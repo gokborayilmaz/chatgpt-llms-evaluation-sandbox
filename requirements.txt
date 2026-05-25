@@ -1,0 +1,5 @@
+upsonic
+pydantic
+python-dotenv
+streamlit
+pandas
